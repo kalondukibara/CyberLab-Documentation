@@ -23,3 +23,13 @@ The lab operates within a `10.0.0.0/24` subnet managed by a dedicated VirtualBox
 ## Security Configuration
 *   **Firewall:** All nodes are configured with host-based firewalls; traffic is permitted only between required nodes to simulate a production-hardened environment.
 *   **Isolation:** The lab is strictly confined to a virtualized environment to prevent unintended interaction with the external WAN.
+
+## Network Topology
+```mermaid
+graph TD
+    subgraph "Internal Lab Network (10.0.0.0/24)"
+        DC[Domain Controller<br/>10.0.0.10] --- Switch((Virtual Switch))
+        SIEM[SIEM/Security Node<br/>10.0.0.20] --- Switch
+        Target[Metasploitable<br/>10.0.0.30] --- Switch
+        Kali[Kali Linux<br/>10.0.0.40] --- Switch
+    end
