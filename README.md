@@ -1,14 +1,14 @@
-# CyberLabNet Security Environment
+# Four-Node Security Lab
 
-## Overview
-This repository documents the setup, configuration and routing of a custom 4-node cybersecurity lab designed for SIEM monitoring and penetration testing.
+A robust four-node security ecosystem designed to bridge the gap between detection engineering and offensive operations. This environment provides the infrastructure to implement comprehensive log ingestion, monitor security events in real-time, and execute ethical hacking workflows to validate defensive controls.
 
-## Infrastructure
-The lab is completely isolated using VirtualBox internal networking ('CyberLabNet') and consistes of the following nodes:
-**Windows Server 2022:** Active Directory Domain Controller
-**Ubuntu:** SIEM (Watchtower)
-**Kali Linux:** Attack simulation node
-**Metasploitable:** Insecure target dummy
+## Technologies Used
+- **Hypervisor:** VirtualBox
+- **Domain Controller:** Windows Server 2022
+- **SIEM:** Ubuntu (Elastic Stack/Wazuh)
+- **Attack Node:** Kali Linux
+- **Target Node:** Metasploitable
 
-##Routing Configuration
-To ensure a predictable and stable environment for log ingestion and targeting, **static routing** is employed across all interfaces. 
+## Documentation
+- [Architecture & Network Topology](architecture.md)
+- [Setup & Static Routing](setup/static-routing.md)
